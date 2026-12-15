@@ -2,13 +2,11 @@ name: docker
 
 on:
   push:
-    branches:
-      - 'main'
-      - 'release/**'
+    paths-ignore:
+      - 'docs/**'
   pull_request:
-    branches:
-      - 'main'
-      - 'release/**'
+    paths-ignore:
+      - 'docs/**'
 
 jobs:
   docker-basic:

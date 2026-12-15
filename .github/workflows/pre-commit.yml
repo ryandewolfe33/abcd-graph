@@ -2,13 +2,7 @@ name: pre-commit
 
 on:
   push:
-    branches:
-      - 'main'
-      - 'release/**'
   pull_request:
-    branches:
-      - 'main'
-      - 'release/**'
 
 jobs:
   pre-commit:
