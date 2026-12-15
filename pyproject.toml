@@ -47,6 +47,8 @@ dev = [
     "pytest-cov>=6.0.0",
     "pytest-benchmark>=5.3.0",
     "ty>=0.0.80",
+    "networkx>=3.6.1",
+    "igraph>=1.0.0",
 ]
 docs = [
     "matplotlib>=3.8",
